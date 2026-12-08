@@ -128,4 +128,4 @@ $DOC_STYLE_HOME/
 
 `.gitignore` 已覆盖缓存、系统文件、虚拟环境、样本文档和数据文件；测试脚本与自检画像已移除。数据目录不要纳入版本库，画像的 `spec.json` 含本地文件路径。
 
-许可 MIT，见 `LICENSE`。本仓库为私有仓库。
+许可 MIT，见 `LICENSE`。
